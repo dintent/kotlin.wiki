@@ -14,6 +14,7 @@ https://facebook.github.io/react-native/
  - 다양한 플랫폼에서 사용가능(JVM, JS, Native등)
    * Kotlin/Native에서의 타깃 (iOS, MacOS, Android, Windows, Linux, WebAssembly등)
 
+
 2) Benefits
  - 자료형 오류를 미리 잡을 수 있는 정적언어
  - NPE를 피하기 쉽게 Null 선언을 위해서는 변수에 ?를 지정해 줘야한다. NPE에서 자유롭다
@@ -25,7 +26,7 @@ https://facebook.github.io/react-native/
  - 자바 : 한번 작성한 코드를 멀티플랫폼에서 동작시키자를 모토로 시작 (JVM을 통해 가능) by James Gosling, 및 Sun -> Oracle인수이후 유료전환 (open JDK + Oracle JDK), Open JDK를 잘 패키징한 Julu를 활용하자. Oracle JDK는 몇가지 상용화기능 및 빠른 보안패치가 가능하다.
  - 
 
-## Crammer
+## Grammar
 ### 1. What is Kotlin
 1) 변수 선언
  - val(불변), var(가변) 
@@ -47,7 +48,7 @@ https://facebook.github.io/react-native/
   - 16진법(0x)및 2진법(0b)를 접두어로 붙여 사용할 수 있다.
   - 실수자료형 : Double(64bit), Float(32)로 첫 bit는 부호(+=0 or -=1), 8 bit는 지수, 나머지는 가수를 표현 
     * 부동소숫점중에 2진법변환시 무한반복되는 경우는 메모리 공간상의 제약으로 인하여 약간의 오차가 존재한다. (e.g. double = 0.1)
-
+  - 자료형의 범위를 출력해 볼수 있다. (e.g. println("Long min: " + Long.MIN_VALUE + "Max: " + Long.MAX_VALUE)
 
 
 
